@@ -1,0 +1,48 @@
+{
+    "author": "github.dev@gravitymuffin.nl",
+    "dependencies": {},
+    "keywords": [],
+    "name": "starfield",
+    "pebble": {
+        "capabilities": [
+            "health"
+        ],
+        "displayName": "STARFIELD",
+        "manifestVersion": 2,
+        "projectType": "native",
+        "resources": {
+            "media": [
+                {
+                    "file": "fonts/marathonshapiro_wide65.otf",
+                    "name": "MARATHONSHAPIRO_WIDE65_54",
+                    "targetPlatforms": null,
+                    "type": "font"
+                },
+                {
+                    "file": "fonts/khinterference-regular.otf",
+                    "name": "KHINTERFERENCE_REGULAR_23",
+                    "targetPlatforms": null,
+                    "type": "font"
+                },
+                {
+                    "file": "fonts/khinterference-regular.otf",
+                    "name": "KHINTERFERENCE_REGULAR_20",
+                    "targetPlatforms": null,
+                    "type": "font"
+                }
+            ]
+        },
+        "sdkVersion": "3",
+        "targetPlatforms": [
+            "emery"
+        ],
+        "usesPermissions": [
+            "Health"
+        ],
+        "uuid": "4874c2cd-c202-4ab8-b459-a573815661f8",
+        "watchapp": {
+            "watchface": true
+        }
+    },
+    "version": "1.0.0"
+}
